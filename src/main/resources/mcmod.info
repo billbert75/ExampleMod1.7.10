@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "${modId}",
+    "name": "${modName}",
+    "description": "A crude joke mod. Hold P.",
+    "version": "${modVersion}",
+    "mcversion": "${minecraftVersion}",
+    "authorList": []
+  }
+]
