@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "peemod",
+    "name": "Pee Mod",
+    "description": "A crude joke mod. Hold P.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": []
+  }
+]
