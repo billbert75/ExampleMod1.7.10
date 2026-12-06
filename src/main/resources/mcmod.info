@@ -1,15 +1,5 @@
 [
   {
-    "modid": "peemod",
-    "name": "Pee Mod",
-    "description": "A crude joke mod. Hold P.",
-    "version": "${version}",
-    "mcversion": "${mcversion}",
-    "authorList": []
-  }
-]
-[
-  {
     "modid": "${modId}",
     "name": "${modName}",
     "description": "A slot machine for Fisk's Superheroes: gamble iron, gold and diamonds for Creetle Shells, Iridescent Gold and XP.",
